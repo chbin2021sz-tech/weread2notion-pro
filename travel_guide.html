@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026意法家庭自驾旅行攻略｜读者友好版</title>
+  <style>
+    :root {
+      --bg: #f3f7ff;
+      --card: #ffffff;
+      --ink: #1f2f4d;
+      --muted: #6f82a8;
+      --line: #e2eafd;
+      --primary: #2f5bff;
+      --ok: #27b96f;
+      --mid: #f3a819;
+      --high: #ef5b6c;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: var(--ink);
+      background: linear-gradient(180deg, #eaf1ff 0%, #f8faff 36%, var(--bg) 100%);
+    }
+
+    .container { max-width: 1180px; margin: 0 auto; padding: 20px 16px 56px; }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 8px 24px rgba(44, 74, 142, .08);
+      margin-bottom: 14px;
+    }
+
+    h1 { margin: 0; font-size: 34px; color: #1d4196; }
+    h2 { margin: 0 0 10px; font-size: 24px; color: #1f3f7d; }
+    h3 { margin: 0 0 4px; font-size: 19px; color: #1f4ea8; }
+    .sub { margin-top: 8px; color: #5f739d; }
+
+    .quick-nav {
+      position: sticky;
+      top: 8px;
+      z-index: 10;
+      background: rgba(255, 255, 255, .92);
+      backdrop-filter: blur(6px);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 10px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .quick-nav a {
+      text-decoration: none;
+      color: #2e58c5;
+      background: #edf2ff;
+      padding: 6px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .kpis, .days-grid { display: grid; gap: 10px; }
+    .kpis { grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); margin-top: 14px; }
+    .days-grid { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+
+    .kpi, .day-mini {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: #f7faff;
+      padding: 12px;
+    }
+
+    .kpi b { font-size: 25px; color: #2e57c4; }
+
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+    .pill {
+      padding: 4px 10px;
+      font-size: 12px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+
+    .ok { background: #eafaf1; color: #1a995b; }
+    .mid { background: #fff5de; color: #ab710b; }
+    .high { background: #ffe9ed; color: #be3d50; }
+    .info { background: #ecf2ff; color: #2d5cc8; }
+
+    .map { width: 100%; height: 310px; border: 0; border-radius: 14px; }
+
+    .day-wrap { display: grid; grid-template-columns: 1.05fr 1fr; gap: 10px; }
+    .box {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px;
+      background: #fbfdff;
+    }
+
+    .route { color: #5b6f97; margin: 6px 0 10px; font-size: 14px; }
+    .list { margin: 8px 0 0; padding-left: 18px; }
+    .list li { margin: 6px 0; }
+
+    .maplink {
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      color: #2459cb;
+      font-weight: 700;
+    }
+
+    .reader-tip {
+      border-left: 4px solid var(--primary);
+      background: #f2f6ff;
+      padding: 10px 12px;
+      color: #3c5488;
+      border-radius: 8px;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+
+    @media (max-width: 900px) {
+      .day-wrap { grid-template-columns: 1fr; }
+      .map { height: 250px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <nav class="quick-nav">
+      <a href="#overview">总览</a><a href="#d1">D1</a><a href="#d2">D2</a><a href="#d3">D3</a><a href="#d4">D4</a><a href="#d5">D5</a><a href="#d6">D6</a><a href="#d7">D7</a>
+    </nav>
+
+    <section class="card" id="overview">
+      <h1>2026 意法家庭自驾 7 天攻略</h1>
+      <div class="sub">米兰 → 佛罗伦萨 → 尼斯 → 埃兹 → 摩纳哥 → 科莫湖 → 马尔彭萨机场（MXP）</div>
+      <div class="kpis">
+        <div class="kpi"><b>7天</b><div>舒适节奏，不暴走</div></div>
+        <div class="kpi"><b>~1,040km</b><div>预计总路程</div></div>
+        <div class="kpi"><b>2个</b><div>长途转场日</div></div>
+        <div class="kpi"><b>家庭友好</b><div>老人孩子可执行</div></div>
+      </div>
+      <div class="reader-tip">读者友好建议：先看下方“7天卡片”，再按每天模块点开地图，最后按“拍照 + 餐饮”落地执行即可。</div>
+    </section>
+
+    <section class="card">
+      <h2>第一部分｜7天总路线图 + 每天时间距离</h2>
+      <iframe class="map" src="https://www.google.com/maps?q=Milan,+Italy&output=embed" loading="lazy"></iframe>
+      <a class="maplink" target="_blank" href="https://www.google.com/maps/dir/Milan,+Italy/Florence,+Italy/The+Mall+Firenze,+Via+Europa,+8,+50066+Leccio+FI,+Italy/Nice,+France/%C3%88ze,+France/Monaco/Como,+Italy/Milan+Malpensa+Airport,+21010+Ferno+VA,+Italy">打开 7 天总路线 Google Maps</a>
+
+      <div class="days-grid" style="margin-top:12px">
+        <div class="day-mini"><h3>D1 米兰</h3><div class="meta"><span class="pill ok">低强度</span><span class="pill info">50km</span><span class="pill info">1-1.5h</span></div></div>
+        <div class="day-mini"><h3>D2 米兰→佛罗伦萨</h3><div class="meta"><span class="pill mid">中强度</span><span class="pill info">高铁 1h40-45m</span></div></div>
+        <div class="day-mini"><h3>D3 佛罗伦萨购物</h3><div class="meta"><span class="pill mid">中强度</span><span class="pill info">70-80km</span><span class="pill info">1.5-2h</span></div></div>
+        <div class="day-mini"><h3>D4 佛罗伦萨→尼斯</h3><div class="meta"><span class="pill high">中高强度</span><span class="pill info">420km</span><span class="pill info">5.5-6h</span></div></div>
+        <div class="day-mini"><h3>D5 南法环线</h3><div class="meta"><span class="pill mid">中强度</span><span class="pill info">50-65km</span><span class="pill info">2-2.5h</span></div></div>
+        <div class="day-mini"><h3>D6 尼斯→科莫湖</h3><div class="meta"><span class="pill high">中高强度</span><span class="pill info">360-385km</span><span class="pill info">5-5.5h</span></div></div>
+        <div class="day-mini"><h3>D7 科莫→MXP</h3><div class="meta"><span class="pill mid">中强度</span><span class="pill info">50km</span><span class="pill info">1-1.5h + 机场3h</span></div></div>
+      </div>
+    </section>
+
+    <section class="card" id="d1"><h2>D1｜米兰</h2><div class="route">机场→《最后的晚餐》→大教堂→拱廊｜约50km｜1-1.5h</div><div class="day-wrap"><div><iframe class="map" src="https://www.google.com/maps?q=Duomo+di+Milano&output=embed"></iframe><a class="maplink" target="_blank" href="https://www.google.com/maps/dir/Milan+Malpensa+Airport,+21010+Ferno+VA,+Italy/Santa+Maria+delle+Grazie,+Piazza+di+Santa+Maria+delle+Grazie,+2,+20123+Milano+MI,+Italy/Piazza+del+Duomo,+Milano,+MI,+Italy/Galleria+Vittorio+Emanuele+II,+Piazza+del+Duomo,+Milano,+MI,+Italy">Day1 地图</a></div><div class="box"><b>游玩路线安排</b><ul class="list"><li>落地休整，下午参观《最后的晚餐》</li><li>傍晚大教堂广场与拱廊散步</li></ul><b>拍照打卡点</b><ul class="list"><li>大教堂正面广场</li><li>拱廊中轴线透视</li></ul><b>餐饮推荐</b><ul class="list"><li>晚餐可民宿做饭（轻松）</li><li>外食可试米兰炖饭</li></ul></div></div></section>
+    <section class="card" id="d2"><h2>D2｜米兰→佛罗伦萨</h2><div class="route">米兰中央站→SMN→美第奇礼拜堂→领主广场→百花大教堂｜高铁1h40-45m</div><div class="day-wrap"><div><iframe class="map" src="https://www.google.com/maps?q=Firenze+Santa+Maria+Novella&output=embed"></iframe><a class="maplink" target="_blank" href="https://www.google.com/maps/dir/Milano+Centrale,+Piazza+Duca+d'Aosta,+1,+20124+Milano+MI,+Italy/Firenze+Santa+Maria+Novella,+Piazza+della+Stazione,+50123+Firenze+FI,+Italy/Cappelle+Medicee,+Piazza+di+Madonna+degli+Aldobrandini,+6,+50123+Firenze+FI,+Italy/Piazza+della+Signoria,+Firenze,+FI,+Italy/Cattedrale+di+Santa+Maria+del+Fiore,+Piazza+del+Duomo,+Firenze,+FI,+Italy">Day2 地图</a></div><div class="box"><b>游玩路线安排</b><ul class="list"><li>高铁转场，市区轻量步行</li><li>下午老城核心区打卡</li></ul><b>拍照打卡点</b><ul class="list"><li>百花大教堂正面</li><li>领主广场雕塑群</li></ul><b>餐饮推荐</b><ul class="list"><li>帕尼尼 / 意面 / Gelato</li></ul></div></div></section>
+    <section class="card" id="d3"><h2>D3｜佛罗伦萨购物日</h2><div class="route">取车→The Mall→回城晚餐｜70-80km｜1.5-2h</div><div class="day-wrap"><div><iframe class="map" src="https://www.google.com/maps?q=The+Mall+Firenze&output=embed"></iframe><a class="maplink" target="_blank" href="https://www.google.com/maps/dir/Florence,+Italy/The+Mall+Firenze,+Via+Europa,+8,+50066+Leccio+FI,+Italy/Florence,+Italy">Day3 地图</a></div><div class="box"><b>游玩路线安排</b><ul class="list"><li>上午取车，奥莱集中购物</li><li>傍晚返城吃T骨牛排</li></ul><b>拍照打卡点</b><ul class="list"><li>The Mall品牌街区</li><li>佛罗伦萨橱窗街</li></ul><b>餐饮推荐</b><ul class="list"><li>T骨牛排 + 烤蔬菜</li></ul></div></div></section>
+    <section class="card" id="d4"><h2>D4｜佛罗伦萨→尼斯</h2><div class="route">佛罗伦萨→尼斯｜420km｜5.5-6h</div><div class="day-wrap"><div><iframe class="map" src="https://www.google.com/maps?q=Nice,+France&output=embed"></iframe><a class="maplink" target="_blank" href="https://www.google.com/maps/dir/Florence,+Italy/Nice,+France">Day4 地图</a></div><div class="box"><b>游玩路线安排</b><ul class="list"><li>长途转场，中途至少休息2次</li><li>傍晚天使湾散步</li></ul><b>拍照打卡点</b><ul class="list"><li>英国人散步大道</li><li>天使湾海岸线</li></ul><b>餐饮推荐</b><ul class="list"><li>长途日建议民宿简餐</li></ul></div></div></section>
+    <section class="card" id="d5"><h2>D5｜尼斯→埃兹→摩纳哥→尼斯</h2><div class="route">南法环线｜50-65km｜2-2.5h</div><div class="day-wrap"><div><iframe class="map" src="https://www.google.com/maps?q=Monaco&output=embed"></iframe><a class="maplink" target="_blank" href="https://www.google.com/maps/dir/Nice,+France/%C3%88ze,+France/Monaco/Nice,+France">Day5 地图</a></div><div class="box"><b>游玩路线安排</b><ul class="list"><li>埃兹山城 + 花园</li><li>摩纳哥港口/王宫区/蒙特卡罗</li></ul><b>拍照打卡点</b><ul class="list"><li>埃兹俯瞰点</li><li>摩纳哥港口</li></ul><b>餐饮推荐</b><ul class="list"><li>尼斯沙拉、海鲜意面</li></ul></div></div></section>
+    <section class="card" id="d6"><h2>D6｜尼斯→科莫湖</h2><div class="route">尼斯→Como/Cernobbio｜360-385km｜5-5.5h</div><div class="day-wrap"><div><iframe class="map" src="https://www.google.com/maps?q=Como,+Italy&output=embed"></iframe><a class="maplink" target="_blank" href="https://www.google.com/maps/dir/Nice,+France/Cernobbio,+Province+of+Como,+Italy">Day6 地图</a></div><div class="box"><b>游玩路线安排</b><ul class="list"><li>长途回意大利，不绕景点</li><li>傍晚湖边散步看日落</li></ul><b>拍照打卡点</b><ul class="list"><li>科莫湖步道</li><li>Cernobbio湖岸</li></ul><b>餐饮推荐</b><ul class="list"><li>民宿做饭/湖边烩饭</li></ul></div></div></section>
+    <section class="card" id="d7"><h2>D7｜科莫湖→马尔彭萨机场</h2><div class="route">Como→MXP｜50km｜1-1.5h + 机场3h</div><div class="day-wrap"><div><iframe class="map" src="https://www.google.com/maps?q=Milan+Malpensa+Airport&output=embed"></iframe><a class="maplink" target="_blank" href="https://www.google.com/maps/dir/Como,+Italy/Milan+Malpensa+Airport,+21010+Ferno+VA,+Italy">Day7 地图</a></div><div class="box"><b>游玩路线安排</b><ul class="list"><li>湖边晨间散步后退房</li><li>还车、退税、值机</li></ul><b>拍照打卡点</b><ul class="list"><li>清晨湖边</li><li>机场 Ending Shot</li></ul><b>餐饮推荐</b><ul class="list"><li>机场内简餐最稳妥</li></ul></div></div></section>
+  </main>
+</body>
+</html>
